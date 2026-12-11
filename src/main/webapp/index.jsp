@@ -4,7 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cloud DevOps Deployment</title>
+
+<title>TechPro Academy | AWS DevOps Cybersecurity Training</title>
 
 <style>
 * {
@@ -15,107 +16,211 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #07152e, #102b50, #07152e);
+    background: #24070e;
     color: white;
-    min-height: 100vh;
-    text-align: center;
 }
 
 header {
-    padding: 35px 20px;
+    background: #18040a;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    border-bottom: 2px solid #123d83;
 }
 
-header h1 {
-    font-size: 34px;
-    color: #38d9ff;
-    margin-bottom: 15px;
-}
-
-header p {
-    color: #cbd5e1;
-    font-size: 17px;
-}
-
-.success {
-    margin: 20px auto;
-    padding: 18px;
-    max-width: 850px;
-    background: rgba(34, 197, 94, 0.12);
-    border: 1px solid #22c55e;
-    border-radius: 12px;
-    color: #4ade80;
-    font-size: 20px;
-}
-
-.container {
-    max-width: 1100px;
-    margin: 30px auto;
-    padding: 20px;
-}
-
-.section-title {
-    color: #38d9ff;
-    margin: 35px 0 25px;
+.logo {
     font-size: 27px;
+    font-weight: bold;
+    color: #ffffff;
 }
 
-.cards {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    gap: 22px;
+.logo span {
+    color: #168bff;
 }
 
-.card {
-    background: rgba(255,255,255,0.08);
-    border: 1px solid rgba(255,255,255,0.15);
-    padding: 25px 15px;
-    border-radius: 15px;
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #2196ff;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #410b18, #24070e, #111c38);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #258cff;
+}
+
+.hero p {
+    color: #ddd;
+    font-size: 18px;
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #087cf0;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-weight: bold;
     transition: 0.3s;
 }
 
-.card:hover {
+.btn:hover {
+    background: #0055b5;
+    transform: translateY(-3px);
+}
+
+.section {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.section h2 span {
+    color: #2593ff;
+}
+
+.subtitle {
+    color: #c7c7c7;
+    margin-bottom: 35px;
+}
+
+.courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.course {
+    background: #390c17;
+    border: 1px solid #183f7d;
+    padding: 30px 20px;
+    border-radius: 14px;
+    transition: 0.3s;
+}
+
+.course:hover {
     transform: translateY(-8px);
-    background: rgba(56,217,255,0.15);
-    border-color: #38d9ff;
+    border-color: #258cff;
+    box-shadow: 0 8px 25px rgba(0,120,255,0.2);
 }
 
 .icon {
     font-size: 48px;
-    margin-bottom: 15px;
+    color: #168bff;
+    margin-bottom: 18px;
 }
 
-.card h3 {
-    color: #ffffff;
-    margin-bottom: 10px;
+.course h3 {
+    color: #55aaff;
+    margin-bottom: 12px;
+    font-size: 21px;
 }
 
-.card p {
-    color: #aebfd3;
+.course p {
+    color: #ddd;
+    line-height: 1.6;
     font-size: 14px;
 }
 
-.deployment {
-    margin: 40px auto;
-    padding: 25px;
-    background: rgba(255,255,255,0.07);
-    border-radius: 15px;
-    max-width: 800px;
+.features {
+    background: #18040a;
 }
 
-.deployment h2 {
-    color: #38d9ff;
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 25px;
+}
+
+.feature {
+    padding: 25px;
+}
+
+.feature h3 {
+    color: #55aaff;
+    margin: 12px 0;
+}
+
+.feature p {
+    color: #ccc;
+    line-height: 1.5;
+}
+
+.about {
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.9;
+    color: #ddd;
+}
+
+.cta {
+    background: linear-gradient(120deg, #092b60, #153f7d);
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: 32px;
     margin-bottom: 15px;
 }
 
-footer {
-    padding: 25px;
-    color: #94a3b8;
-    border-top: 1px solid #334155;
+.contact {
+    padding: 50px 20px;
+    text-align: center;
 }
 
-@media(max-width:600px) {
-    header h1 {
-        font-size: 25px;
+.contact p {
+    margin: 12px;
+    color: #ddd;
+}
+
+footer {
+    background: #100208;
+    text-align: center;
+    padding: 25px;
+    color: #aaa;
+    border-top: 1px solid #183f7d;
+}
+
+@media(max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
     }
 }
 </style>
@@ -123,119 +228,164 @@ footer {
 
 <body>
 
+<!-- Navigation -->
 <header>
-    <h1>☁ CLOUD TECHNOLOGY HUB</h1>
-    <p>Cloud Computing | DevOps | Cybersecurity | Automation</p>
+    <div class="logo">TECH<span>PRO</span> ACADEMY</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
 </header>
 
-<div class="success">
-    ✅ Congratulations! Java Application Successfully Deployed!
-    <br><br>
-    <strong>Application Version: 10</strong>
-</div>
+<!-- Hero Section -->
+<section class="hero" id="home">
 
-<div class="container">
+    <h1>Build Your Future With <span>Cloud & Cybersecurity</span></h1>
 
-    <h2 class="section-title">☁ Cloud Platforms</h2>
+    <p>
+        Learn industry-oriented skills through practical training,
+        real-time projects and expert guidance in AWS, DevOps,
+        Cloud Computing and Cybersecurity.
+    </p>
 
-    <div class="cards">
-        <div class="card">
-            <div class="icon">🟠</div>
-            <h3>AWS</h3>
-            <p>Amazon Web Services</p>
+    <a href="#courses" class="btn">Explore Our Courses</a>
+
+</section>
+
+<!-- Courses -->
+<section class="section" id="courses">
+
+    <h2>Our <span>Professional Courses</span></h2>
+
+    <p class="subtitle">
+        Master the latest technologies with hands-on training.
+    </p>
+
+    <div class="courses">
+
+        <div class="course">
+            <div class="icon">☁️</div>
+            <h3>AWS Cloud Computing</h3>
+            <p>
+                EC2, S3, IAM, VPC, Load Balancer,
+                Auto Scaling, RDS and CloudWatch.
+            </p>
         </div>
 
-        <div class="card">
-            <div class="icon">🔷</div>
-            <h3>Microsoft Azure</h3>
-            <p>Cloud Infrastructure</p>
+        <div class="course">
+            <div class="icon">⚙️</div>
+            <h3>DevOps Engineering</h3>
+            <p>
+                Linux, Git, GitHub, Maven, Jenkins,
+                Docker, Kubernetes and Terraform.
+            </p>
         </div>
 
-        <div class="card">
-            <div class="icon">🌐</div>
-            <h3>Google Cloud</h3>
-            <p>Cloud Computing</p>
-        </div>
-    </div>
-
-    <h2 class="section-title">⚙ DevOps Technologies</h2>
-
-    <div class="cards">
-        <div class="card">
-            <div class="icon">🐳</div>
-            <h3>Docker</h3>
-            <p>Containerization</p>
-        </div>
-
-        <div class="card">
-            <div class="icon">☸️</div>
-            <h3>Kubernetes</h3>
-            <p>Container Orchestration</p>
-        </div>
-
-        <div class="card">
-            <div class="icon">🔧</div>
-            <h3>Jenkins</h3>
-            <p>CI/CD Automation</p>
-        </div>
-
-        <div class="card">
-            <div class="icon">🌿</div>
-            <h3>Git & GitHub</h3>
-            <p>Version Control</p>
-        </div>
-
-        <div class="card">
-            <div class="icon">🏗️</div>
-            <h3>Terraform</h3>
-            <p>Infrastructure as Code</p>
-        </div>
-    </div>
-
-    <h2 class="section-title">🛡 Cybersecurity Technologies</h2>
-
-    <div class="cards">
-        <div class="card">
-            <div class="icon">🐉</div>
-            <h3>Kali Linux</h3>
-            <p>Security Testing</p>
-        </div>
-
-        <div class="card">
-            <div class="icon">🔍</div>
-            <h3>Wireshark</h3>
-            <p>Network Analysis</p>
-        </div>
-
-        <div class="card">
+        <div class="course">
             <div class="icon">🛡️</div>
-            <h3>Firewall</h3>
-            <p>Network Protection</p>
+            <h3>Cybersecurity</h3>
+            <p>
+                Network Security, Ethical Hacking,
+                Kali Linux, Wireshark and OWASP.
+            </p>
         </div>
 
-        <div class="card">
+        <div class="course">
             <div class="icon">🔐</div>
-            <h3>OWASP</h3>
-            <p>Web Application Security</p>
+            <h3>Cloud Security</h3>
+            <p>
+                IAM Security, Encryption, Access
+                Management, Monitoring and Compliance.
+            </p>
         </div>
-    </div>
 
-    <div class="deployment">
-        <h2>🚀 Deployment Information</h2>
-        <p>Application: Java Hello World Web Application</p>
-        <br>
-        <p>Platform: AWS Cloud / Jenkins</p>
-        <br>
-        <p>Build Tool: Apache Maven</p>
-        <br>
-        <p>Status: 🟢 Successfully Deployed</p>
     </div>
+</section>
 
-</div>
+<!-- Why Choose Us -->
+<section class="section features">
+
+    <h2>Why Choose <span>TechPro Academy?</span></h2>
+
+    <p class="subtitle">
+        Learn. Practice. Build. Grow.
+    </p>
+
+    <div class="feature-grid">
+
+        <div class="feature">
+            <div class="icon">👨‍💻</div>
+            <h3>Expert Trainers</h3>
+            <p>Learn from experienced industry professionals.</p>
+        </div>
+
+        <div class="feature">
+            <div class="icon">💻</div>
+            <h3>Real-Time Projects</h3>
+            <p>Work on practical industry-based assignments.</p>
+        </div>
+
+        <div class="feature">
+            <div class="icon">📜</div>
+            <h3>Certification Guidance</h3>
+            <p>Get guidance for relevant industry certifications.</p>
+        </div>
+
+        <div class="feature">
+            <div class="icon">🚀</div>
+            <h3>Career Support</h3>
+            <p>Resume preparation, interview practice and placement assistance.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- About -->
+<section class="section" id="about">
+
+    <h2>About <span>Our Institute</span></h2>
+
+    <p class="about">
+        TechPro Academy is dedicated to providing practical,
+        career-focused technology training in Cloud Computing,
+        AWS, DevOps and Cybersecurity. Our learning approach
+        combines technical concepts, hands-on labs, real-time
+        projects and interview preparation to help students
+        develop job-ready skills.
+    </p>
+
+</section>
+
+<!-- Call to Action -->
+<section class="cta">
+
+    <h2>Start Your IT Career Today!</h2>
+
+    <p>Take the next step towards becoming a Cloud, DevOps or Cybersecurity professional.</p>
+
+    <a href="#contact" class="btn">Contact Us Now</a>
+
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+
+    <h2>Contact <span style="color:#258cff;">Us</span></h2>
+
+    <p>📞 Phone: +91 XXXXXXXXXX</p>
+
+    <p>📧 Email: info@example.com</p>
+
+    <p>📍 Location: Your Institute Address</p>
+
+</section>
 
 <footer>
-    <p>© 2026 Cloud DevOps & Cybersecurity Technology Hub</p>
-    <p>Powered by Java | Maven | Jenkins | AWS</p>
+    <p>© 2026 TechPro Academy. All Rights Reserved.</p>
+    <p>AWS | DevOps | Cloud Computing | Cybersecurity</p>
 </footer>
 
 </body>
